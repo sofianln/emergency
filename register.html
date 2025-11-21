@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/custom.css" />
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="css/general.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/burger.css" />
+    <link rel="stylesheet" href="css/cards.css" />
+    <link rel="stylesheet" href="css/forms.css" />
+    <link rel="icon" type="image/png" href="img/fav.png" />
+    <title>Indberet Digital Hjernevask</title>
+    <meta
+      name="description"
+      content="Indberet mistænkelig online manipulation, falske profiler eller målrettet påvirkning. Beskriv hændelsen og vedhæft dokumentation."
+    />
+  </head>
+  <body id="register">
+    <header>
+      <nav>
+        <div id="logotype-wrapper" class="logo">
+          <a href="index.html"> DIGITAL HJERNEVASK </a>
+        </div>
+        <ul class="menu">
+          <li><a class="menuItem" href="instruction.html">Nærkontakt</a></li>
+          <li>
+            <a class="menuItem" href="register.html" aria-current="page"
+              >Indberet</a
+            >
+                <li><li><button id="darkmodebutton" class="darkmodebutton" aria-pressed="false">Dark Mode</button></li>
+          </li>
+        </ul>
+        <button class="burger">
+          <span class="line"></span>
+          <span class="line"></span>
+          <span class="line"></span>
+        </button>
+      </nav>
+    </header>
+
+    <main>
+      <h1>Indberet mistænkelig digital påvirkning</h1>
+
+      <section id="form-section">
+        <article id="form-info">
+          <h2>Hvad kan du indberette?</h2>
+          <p>
+            Beskriv kort, hvad der er sket: fx <strong>falsk profil</strong>,
+            <strong>aggressiv rekruttering til lukkede grupper</strong>,
+            <strong>koordineret spam</strong>, eller
+            <strong>manipulerende indhold</strong> i dit feed. Vedhæft gerne
+            skærmbilleder. Du kan være anonym.
+          </p>
+          <p class="small">
+            <strong>Vigtigt:</strong> Del ikke adgangskoder eller følsomme
+            personoplysninger. Ved akut fare: ring 112.
+          </p>
+        </article>
+
+        <h2 class="indberet-smitte-h2">Indberet</h2>
+
+        <form
+          id="webform"
+          method="post"
+          action="tak.html"
+          novalidate
+          aria-describedby="privacy-note"
+        >
+          <fieldset>
+            <legend>Hændelse</legend>
+
+            <label for="category">Kategori</label>
+            <select id="category" name="category" required>
+              <option value="" disabled selected>Vælg kategori</option>
+              <option value="fake-profile">Falsk profil</option>
+              <option value="closed-group">Lukket/hemmelig gruppe</option>
+              <option value="manipulative-content">
+                Manipulerende indhold
+              </option>
+              <option value="harassment">Chikane/koordineret spam</option>
+              <option value="other">Andet</option>
+            </select>
+
+            <label for="platform">Platform/kilde</label>
+            <input
+              id="platform"
+              name="platform"
+              type="text"
+              placeholder="Fx TikTok, YouTube, Facebook, forum, url"
+              required
+            />
+
+            <label for="description">Beskrivelse</label>
+            <textarea
+              id="description"
+              name="description"
+              rows="8"
+              maxlength="2000"
+              required
+              placeholder="Hvad skete der? Hvem var involveret? Hvordan kontaktede de dig? Hvilke profiler/links?"
+            ></textarea>
+
+            <label for="evidence">Dokumentation (valgfrit)</label>
+            <input
+              id="evidence"
+              name="evidence"
+              type="file"
+              accept=".png,.jpg,.jpeg,.webp,.mp4,.mov,.pdf"
+              multiple
+            />
+          </fieldset>
+
+          <fieldset>
+            <legend>Kontakt (valgfrit)</legend>
+            <div
+              class="radio-group"
+              role="radiogroup"
+              aria-label="Kontaktpræference"
+            >
+              <label class="radio">
+                <input
+                  type="radio"
+                  name="contact_pref"
+                  value="anonymous"
+                  checked
+                />
+                Indsend anonymt
+              </label>
+              <label class="radio">
+                <input type="radio" name="contact_pref" value="email" />
+                Bliv kontaktet
+              </label>
+            </div>
+
+            <label for="email" class="optional"
+              >E-mail (kun hvis du vil kontaktes)</label
+            >
+            <input
+              id="email"
+              name="email"
+              type="email"
+              inputmode="email"
+              placeholder="navn@eksempel.dk"
+              aria-describedby="email-hint"
+            />
+            <p id="email-hint" class="hint">
+              Vi bruger kun e-mail til opfølgning på denne indberetning.
+            </p>
+          </fieldset>
+
+          <fieldset>
+            <legend>Samtykke</legend>
+            <label class="checkbox">
+              <input id="consent" name="consent" type="checkbox" required />
+              Jeg bekræfter, at oplysningerne er korrekte efter bedste viden, og
+              at jeg har læst og accepterer
+            </label>
+          </fieldset>
+
+          <div class="actions">
+            <button class="cta_btn" type="submit">Indsend indberetning</button>
+            <button class="secondary_btn" type="reset">Nulstil</button>
+          </div>
+
+          <div class="status" role="status" aria-live="polite"></div>
+        </form>
+      </section>
+
+      <section id="form-summary">
+        <h2>Opsummering</h2>
+        <article>
+          <p>
+            Når du indsender, laver vi en kort opsummering af hændelsen
+            (kategori, platform, dato) her. Brug den som kvittering eller til
+            intern opfølgning.
+          </p>
+          <div id="summary-content" class="placeholder">
+            Ingen indsendelser endnu.
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <nav class="some">
+        <ul>
+          <li><a href="om.html">Om projektet</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="privacy.html">Privatliv</a></li>
+        </ul>
+      </nav>
+      <nav class="another">
+        <ul>
+          <li><a href="hjælp/akut.html">Akut hjælp</a></li>
+          <li><a href="hjælp/raadgivning.html">Rådgivning</a></li>
+          <li><a href="hjælp/for-paaroerende.html">For pårørende</a></li>
+          <li><a href="hjælp/for-undervisere.html">For undervisere</a></li>
+        </ul>
+      </nav>
+      <nav class="yetanother">
+        <ul>
+          <li>
+            <a href="https://www.instagram.com/" rel="noopener">Instagram</a>
+          </li>
+          <li><a href="https://www.tiktok.com/" rel="noopener">TikTok</a></li>
+          <li><a href="https://www.youtube.com/" rel="noopener">YouTube</a></li>
+          <li><a href="nyhedsbrev.html">Nyhedsbrev</a></li>
+        </ul>
+      </nav>
+    </footer>
+
+    <script src="js/form.js"></script>
+    <script src="js/burger.js"></script>
+  </body>
+</html>

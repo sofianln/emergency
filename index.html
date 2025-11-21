@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="da">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/fonts.css" />
+    <link rel="stylesheet" href="css/general.css" />
+    <link rel="stylesheet" href="css/custom.css" />
+    <link rel="stylesheet" href="css/layout.css" />
+    <link rel="stylesheet" href="css/burger.css" />
+    <link rel="stylesheet" href="css/cards.css" />
+    <link rel="icon" type="image/png" href="img/fav.png" />
+    <title>Digital Hjernevask, Beredskab og Råd</title>
+    <meta name="description" content="Hjælp" />
+  </head>
+  <body id="frontpage">
+    <header>
+      <nav aria-label="Primær">
+        <div id="logotype-wrapper" class="logo">
+          <a href="index.html" aria-label="Til forsiden">
+            DIGITAL HJERNEVASK
+          </a>
+        </div>
+        <ul class="menu" id="main-menu">
+          <li><a class="menuItem" href="instruction.html">Nærkontakt</a></li>
+          <li><a class="menuItem" href="register.html">Indberet</a></li>
+          <li><button class="darkmodebutton">Dark Mode</button></li>
+        </ul>
+        <button
+          class="burger"
+          aria-controls="main-menu"
+          aria-expanded="false"
+          aria-label="Åbn menu"
+        >
+          <span class="line" aria-hidden="true"></span>
+          <span class="line" aria-hidden="true"></span>
+          <span class="line" aria-hidden="true"></span>
+        </button>
+      </nav>
+    </header>
+
+    <section id="main-disclamer" role="banner">
+      <div id="main-disclamer-content">
+        <img
+          src="img/icons/warning.svg"
+          width="64"
+          height="64"
+          alt="Advarsel"
+        />
+        <div>
+          <h1>Digital hjernevask sker i det skjulte</h1>
+          <p class="sub">
+            Lær at spotte manipulation, beskyt dine data, og få hjælp nu.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <main>
+      <section id="daily" aria-labelledby="daily-heading">
+        <h2 id="daily-heading" class="visually-hidden">Daglige highlights</h2>
+
+        <article class="daily_card">
+          <img src="img/teasers/algoritmer.jpg" alt="tlf med sociale medier" />
+          <div class="daily_text">
+            <h3>Sådan virker algoritmisk påvirkning</h3>
+            <p>
+              Forstå hvordan dit feed prioriterer indhold og hvordan det kan
+              bruges til at styre din opmærksomhed og holdninger.
+            </p>
+            <a href="artikler/algoritmisk-paavirkning.html" class="cta_btn"
+              >Se mere</a
+            >
+          </div>
+        </article>
+
+        <article class="daily_card">
+          <img src="img/teasers/tjekliste.jpg" alt="tjekliste" />
+          <div class="daily_text">
+            <h3>Tjekliste: Tegn på digital hjernevask</h3>
+            <p>
+              Kort lunte online? Sort-hvidt verdenssyn? Isolation fra andre
+              kilder? Brug tjeklisten til et hurtigt reality-check.
+            </p>
+            <a href="artikler/tjekliste-tegn.html" class="cta_btn">Se mere</a>
+          </div>
+        </article>
+      </section>
+
+      <section id="breaking" aria-labelledby="breaking-heading">
+        <h2 id="breaking-heading">Aktuelt</h2>
+
+        <article class="news_card">
+          <h3>Falske “venne-anmodninger” lokker til lukkede grupper</h3>
+          <p>
+            Der cirkulerer profiler, der inviterer til “hemmelige fællesskaber”
+            med intens påvirkning. Tjek profilen og rapportér.
+          </p>
+          <img
+            src="img/news/fake-profiles.png"
+            alt="Skærmbillede af en falsk profil med et typisk navn"
+          />
+          <a class="cta_btn" href="nyheder/falske-profiler.html">Læs mere</a>
+        </article>
+
+        <article class="news_card">
+          <h3>Ny guide: Samtaler med en påvirket ven</h3>
+          <p>
+            Trin-for-trin råd til at bevare relationen, stille nysgerrige
+            spørgsmål og sætte sunde grænser.
+          </p>
+          <img
+            src="img/news/samtale-guide.jpg"
+            alt="To personer snakker ved et bord"
+          />
+          <a class="cta_btn" href="guides/samtale-med-ven.html">Læs mere</a>
+        </article>
+
+        <article class="news_card">
+          <h3>Værktøj: Rens dit feed</h3>
+          <p>
+            Lær at nulstille anbefalinger, justere interessedata og begrænse
+            ekstreme kilder i dine indstillinger.
+          </p>
+          <img
+            src="img/news/privacy-settings.png"
+            alt="Telefon med skærm for privatlivsindstillinger"
+          />
+          <a class="cta_btn" href="værktøjer/rens-feed.html">Læs mere</a>
+        </article>
+      </section>
+    </main>
+
+    <footer>
+      <nav class="some" aria-label="Ressourcer">
+        <ul>
+          <li><a href="om.html">Om projektet</a></li>
+          <li><a href="kontakt.html">Kontakt</a></li>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="privacy.html">Privatliv</a></li>
+        </ul>
+      </nav>
+      <nav class="another" aria-label="Hjælp & rådgivning">
+        <ul>
+          <li><a href="hjælp/akut.html">Akut hjælp</a></li>
+          <li><a href="hjælp/raadgivning.html">Rådgivning</a></li>
+          <li><a href="hjælp/for-paaroerende.html">For pårørende</a></li>
+        </ul>
+      </nav>
+      <nav class="yetanother" aria-label="Følg med"></nav>
+    </footer>
+
+    <script src="js/burger.js" defer></script>
+    <!-- <script src="js/main.js" defer></script> -->
+  </body>
+</html>
